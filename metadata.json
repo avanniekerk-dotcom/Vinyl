@@ -1,0 +1,6 @@
+{
+  "name": "Vinyl Cost Calculator",
+  "description": "Calculate the square footage/meters and total price of vinyl, including customizable waste margins, shipping overhead, and unit conversions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
